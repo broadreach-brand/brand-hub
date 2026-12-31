@@ -18,7 +18,11 @@ open(D+'/index.html','w').write(re.sub(r'(src|href)="([^":?]+\.(?:js|css))"',lam
 # after an update, fetch the pictures and files that changed, so nobody keeps seeing old ones from their browser's saved copy
 V={os.path.relpath(os.path.join(r,n),D):hashlib.md5(open(os.path.join(r,n),'rb').read()).hexdigest()[:6] for r,_,f in os.walk(D) if '/.git' not in r and '/tools' not in r for n in f if n.split('.')[-1] in('svg','jpg','png','pptx','html','md','css') and n not in('index.html','README.md')}
 F="(async()=>{try{const k='brand-hub-files',old=JSON.parse(localStorage.getItem(k)||'null'),now=FILES,ch=Object.keys(now).filter(f=>!old||old[f]!==now[f]),go=old?ch:ch.filter(f=>f.startsWith('assets/flags/'));localStorage.setItem(k,JSON.stringify(now));await Promise.all(go.map(f=>fetch(f,{cache:'reload'})));document.querySelectorAll('img').forEach(i=>{const f=i.getAttribute('src');if(go.includes(f))i.src=f+'?v='+now[f]})}catch{}})();\n"
-open(D+'/fresh.js','w').write('const FILES='+json.dumps(V,separators=(',',':'))+';\n'+F)
+# version.txt is always read fresh. If it differs from the page that is open, the browser had an old page saved: get the new one and reload once
+B=hashlib.md5((json.dumps(V)+F+open(D+'/index.html').read()).encode()).hexdigest()[:10]
+open(D+'/version.txt','w').write(B)
+F+="(async()=>{try{const v=(await(await fetch('version.txt',{cache:'no-store'})).text()).trim();if(v!==BUILD&&sessionStorage.getItem('brand-hub-reload')!==v){sessionStorage.setItem('brand-hub-reload',v);await fetch(location.pathname,{cache:'reload'});location.reload()}}catch{}})();\n"
+open(D+'/fresh.js','w').write('const BUILD='+json.dumps(B)+';\nconst FILES='+json.dumps(V,separators=(',',':'))+';\n'+F)
 h=open(D+'/index.html').read();b=h.rindex('</body>') if '</body>' in h else len(h)
 open(D+'/index.html','w').write(h[:b]+f'<script src="fresh.js?v={hashlib.md5(open(D+"/fresh.js","rb").read()).hexdigest()[:8]}"></script>\n'+h[b:])
 P=json.load(open(sys.argv[3])) if len(sys.argv)>3 else []
