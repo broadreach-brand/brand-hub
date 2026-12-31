@@ -1,0 +1,16 @@
+<svg width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#flag-usa-0)">
+<path d="M18 0H0V12H18V0Z" fill="white"/>
+<path d="M18 0H0V0.923077H18V0Z" fill="#B22234"/>
+<path d="M18 2.63739H0V3.56047H18V2.63739Z" fill="#B22234"/>
+<path d="M18 5.27472H0V6.1978H18V5.27472Z" fill="#B22234"/>
+<path d="M18 7.91211H0V8.83519H18V7.91211Z" fill="#B22234"/>
+<path d="M18 10.5494H0V11.4725H18V10.5494Z" fill="#B22234"/>
+<path d="M8 0H0V6.5H8V0Z" fill="#3C3B6E"/>
+</g>
+<defs>
+<clipPath id="flag-usa-0">
+<rect width="18" height="12" rx="2" fill="white"/>
+</clipPath>
+</defs>
+</svg>

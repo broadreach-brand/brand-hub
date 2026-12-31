@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Broad Reach brand hub</title>
+<meta name="claude:search" content="Broad Reach brand hub: a self-serve brand guidelines and design system dashboard with a category bar and a second panel of items on the left. Teams download logos, illustrations, line icons, icon tiles, flags, patterns and maps as SVG, PNG or JPEG, download brand photos in 16:9 and 9:16, get AI agent instructions, templates and past files for projects, learn how brand illustrations are drawn, copy colors and website components, see website page designs, get social, email, newsletter, LinkedIn banner and presentation templates. Also called brand portal, brand kit, style guide or asset library.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/logos/broad-reach-mark-teal.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p id="updated"></p>
+<aside id="side">
+  <div class="rail">
+    <a href="#home" class="brand" aria-label="Broad Reach brand hub home"><img src="assets/logos/broad-reach-mark-white.svg" width="36" height="40" alt=""></a>
+    <a class="cat" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a>
+    <button class="cat" data-cat="Brand" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg><span>Brand</span></button>
+    <button class="cat" data-cat="Graphics" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><circle cx="17" cy="7.250" r="3.300"/><path d="M7.250 13.500l3.500 6.500h-7z"/><rect x="13.700" y="13.700" width="6.500" height="6.500" rx="1.500"/></svg><span>Graphics</span></button>
+    <button class="cat" data-cat="Templates" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.500"/><path d="M4 9.500h16M10 9.500V20"/></svg><span>Templates</span></button>
+    <button class="cat" data-cat="Website" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h5M7 16h8"/></svg><span>Website</span></button>
+    <button class="cat" data-cat="Projects" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500h6l2 2.500h10v10H3z"/></svg><span>Projects</span></button>
+  </div>
+  <div id="panel" hidden>
+    <div class="ph"><h2 id="pt"></h2><button id="hide" aria-label="Hide panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+    <nav id="nav" aria-labelledby="pt">
+      <div data-group="Brand" hidden>
+      <a href="#logos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span>Logos</span><i data-n="logos asendia"></i></a>
+      <a href="#color"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s7 7 7 11.500a7 7 0 01-14 0C5 10 12 3 12 3z"/></svg><span>Color</span></a>
+      <a href="#typography"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></svg><span>Typography</span></a>
+      </div>
+      <div data-group="Graphics" hidden>
+      <a href="#illustrations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 16l5-5 4 4 3-3 4 4"/></svg><span>Illustrations</span><i data-n="illustrations"></i></a>
+      <a class="sub" href="#illustration-guide"><span>Illustration guide</span></a>
+      <a href="#photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4z"/><circle cx="12" cy="13" r="3.300"/></svg><span>Photos</span><i data-n="photos"></i></a>
+      <a href="#line-icons"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.500 7-11a7 7 0 00-14 0c0 4.500 7 11 7 11z"/><path d="M9.500 10l2 2 3.500-3.500"/></svg><span>Line icons</span><i data-n="line-icons"></i></a>
+      <a href="#icon-tiles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><span>Icon tiles</span><i data-n="icon-tiles"></i></a>
+      <a href="#flags"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4.500c4-2.500 8 2 14 0v10c-6 2-10-2.500-14 0"/></svg><span>Flags</span><i data-n="flags"></i></a>
+      <a href="#patterns"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8c4-4 6 4 9 0s5-4 9 0M3 13c4-4 6 4 9 0s5-4 9 0M3 18c4-4 6 4 9 0s5-4 9 0"/></svg><span>Patterns</span><i data-n="patterns"></i></a>
+      <a href="#maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.500 7-11a7 7 0 00-14 0c0 4.500 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>Maps</span><i data-n="maps"></i></a>
+      <a href="#trucks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7.500" cy="17.500" r="1.800"/><circle cx="17" cy="17.500" r="1.800"/></svg><span>Trucks</span><i data-n="trucks"></i></a>
+      </div>
+      <div data-group="Templates" hidden>
+      <a href="#presentation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M12 17v3M8 20h8"/></svg><span>Presentation</span></a>
+      <a href="#newsletters"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h3M8 16h3M14 12h2v4h-2z"/></svg><span>Newsletters</span><i data-n="email news"></i></a>
+      <a href="#social"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><span>Social posts</span><i data-n="posts"></i></a>
+      <a href="#banners"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="2"/></svg><span>LinkedIn banners</span><i data-n="banners"></i></a>
+      <a href="#business-cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6 10h5M6 14h8"/></svg><span>Business cards</span><i data-n="cards"></i></a>
+      </div>
+      <div data-group="Projects" hidden id="pnav">
+      <a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500h6l2 2.500h10v10H3z"/></svg><span>All projects</span><i data-n="projects"></i></a>
+      </div>
+      <div data-group="Website" hidden>
+      <a href="#design-system"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.500l9 5 9-5"/></svg><span>Design system</span></a>
+      <a href="#website-pages"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h5M7 16h8"/></svg><span>Page designs</span><i data-n="site"></i></a>
+      <a href="#website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg><span>UI components</span><i data-n="comps"></i></a>
+      </div>
+    </nav>
+    <div class="help"><b>Can't find what you need?</b><p>Email Hamy on the design team to request a logo, graphic or template.</p><button class="br-btn br-btn-primary" data-copy="hamy@brdrch.com" data-mailto aria-label="Copy hamy@brdrch.com" title="Click to copy">hamy@brdrch.com<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V6a2 2 0 012-2h9v1"/></svg></button></div>
+  </div>
+</aside>
+<button id="shade" aria-label="Close menu"></button>
+<div class="app">
+<div class="pin"><header class="top"><button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="site" href="#home">Broad Reach Brand Hub</a>
+  <label class="search"><span class="sr">Search assets</span><input id="q" type="search" placeholder="Search assets, e.g. truck" autocomplete="off"></label>
+  <button id="askbtn" class="br-btn br-btn-primary" data-copy="hamy@brdrch.com" data-mailto aria-label="Copy the design team email, hamy@brdrch.com" title="Click to copy">hamy@brdrch.com<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V6a2 2 0 012-2h9v1"/></svg></button>
+</header></div>
+<main>
+
+<section id="v-home" class="view">
+  <div class="head"><div class="in"><h1>Overview</h1><p>Download on-brand assets or start from a template.</p></div></div>
+  <div class="in pad">
+    <h2>Most visited</h2>
+    <div class="grid g3" data-grid="featured"></div>
+    <div id="recent" hidden><h2 class="mt">Your recent downloads</h2><div class="recent" id="rlist"></div></div>
+    <h2 class="mt">Browse</h2>
+    <div class="browse">
+      <a href="#illustrations"><img src="assets/browse/illustrations.jpg" alt=""><b>Illustrations</b><span>100 drawings, two versions each</span></a>
+      <a href="#photos"><img src="assets/browse/photos.jpg" alt=""><b>Photos</b><span>28 photos, 16:9 and 9:16</span></a>
+      <a href="#social"><img src="assets/browse/social.jpg" alt=""><b>Social posts</b><span>LinkedIn posts, light and teal</span></a>
+      <a href="#presentation"><img src="assets/browse/presentation.jpg" alt=""><b>Presentation</b><span>Slide template</span></a>
+      <a href="#website-pages"><img src="assets/browse/website.jpg" alt=""><b>Website</b><span>Page designs and components</span></a>
+      <a href="#projects"><img id="ptile" src="assets/projects/folder.svg" alt=""><b>Projects</b><span>AI instructions, templates and files</span></a>
+    </div>
+    <div class="panels mt">
+      <div class="panel"><div class="bar"><h2>Quick colors</h2><a href="#color">All colors</a></div><div id="qc" class="qc"></div></div>
+      <div class="panel"><h2>Which format?</h2><dl>
+        <div><dt>SVG</dt><dd>Web, Figma, Illustrator and print. Sharp at any size.</dd></div>
+        <div><dt>PNG</dt><dd>Slides, documents and email. Transparent background.</dd></div>
+        <div><dt>JPEG</dt><dd>Uploads that don't accept PNG. Solid background.</dd></div>
+        <div><dt>Figma</dt><dd>Press Copy for Figma, then paste on your canvas.</dd></div></dl></div>
+    </div>
+  </div>
+</section>
+
+<section id="v-logos" class="view" hidden>
+  <div class="head"><div class="in"><h1>Logos</h1><p>Teal logo on light backgrounds, all-white logo on dark ones. Never redraw or recolor it.</p><div class="row"><button class="br-btn br-btn-primary" data-zip="logos">Download all logos</button></div></div></div>
+  <div class="in pad">
+    <h2>Broad Reach</h2>
+    <div class="grid g2" data-grid="logos"></div>
+    <h2 class="mt">Asendia</h2>
+    <p class="lead">Black on light backgrounds, white on dark. Available as PNG and JPEG for now.</p>
+    <div class="grid g2" data-grid="asendia"></div>
+  </div>
+  <div class="tint"><div class="in pad">
+    <h2>Give it room</h2>
+    <div class="two">
+      <div><div class="clear"><img src="assets/logos/broad-reach-logo-teal.svg" alt="Broad Reach logo inside its clear space"></div><h3>Clear space</h3><p>Leave at least the width of the "B" on every side. Keep text, photos and graphics out of it.</p></div>
+      <div><div class="mins"><figure><img src="assets/logos/broad-reach-logo-teal.svg" width="166" alt="Full logo at minimum size"><figcaption>Full logo: 166 px wide, or 1.2 in in print</figcaption></figure><figure><img src="assets/logos/broad-reach-mark-teal.svg" height="32" width="28" alt="Logo mark at minimum size"><figcaption>Mark: 32 px tall, or 0.5 in in print</figcaption></figure></div><h3>Minimum size</h3><p>Shown here at actual size on screen. Below 166 px, switch to the mark.</p></div>
+    </div>
+    <h2 class="mt">Don't</h2>
+    <div class="donts">
+      <figure><div><img src="assets/logos/broad-reach-logo-teal.svg" style="transform:scaleX(.68) scaleY(1.25)" alt=""></div><figcaption>Stretch or squash it</figcaption></figure>
+      <figure><div><img src="assets/logos/broad-reach-logo-teal.svg" style="transform:rotate(-9deg)" alt=""></div><figcaption>Rotate it</figcaption></figure>
+      <figure><div><img src="assets/logos/broad-reach-logo-teal.svg" style="filter:hue-rotate(150deg) saturate(2.4) brightness(1.7)" alt=""></div><figcaption>Change its colors</figcaption></figure>
+      <figure><div><span class="crop"><img src="assets/logos/broad-reach-logo-teal.svg" alt=""></span></div><figcaption>Use the wordmark alone</figcaption></figure>
+      <figure><div class="flip"><span class="crop"><img src="assets/logos/broad-reach-logo-teal.svg" alt=""></span><img class="mk" src="assets/logos/broad-reach-mark-teal.svg" alt=""></div><figcaption>Move the mark</figcaption></figure>
+      <figure><div style="background:#005D69"><img src="assets/logos/broad-reach-logo-teal.svg" alt=""></div><figcaption>Put the teal logo on dark</figcaption></figure>
+    </div>
+  </div></div>
+</section>
+
+<section id="v-color" class="view" hidden>
+  <div class="head"><div class="in"><h1>Color</h1><p>Asendia teal does the heavy lifting. Yellow is for the one action that matters most. Click any code to copy it.</p></div></div>
+  <div class="in pad">
+    <div class="bar"><h2>Primary palette</h2><div class="row"><button class="br-btn br-btn-outline" data-tok="css">CSS</button><button class="br-btn br-btn-outline" data-tok="tailwind">Tailwind</button><button class="br-btn br-btn-outline" data-tok="json">JSON</button></div></div>
+    <div id="sw" class="sw"></div>
+    <h2 class="mt">Card color steps</h2>
+    <p class="lead">When a row of cards changes color, step evenly from light to dark, left to right, starting at #A8D8DD.</p>
+    <div id="rampsw" class="rampsw"></div>
+  </div>
+  <div class="tint"><div class="in pad"><h2>Check a color pair</h2><p class="lead">Pick a text color and a background to see if people can read it.</p>
+    <div class="two cc"><div class="ctl"><label for="cfg">Text</label><select id="cfg"></select><label for="cbg">Background</label><select id="cbg"></select><p id="cres" role="status"></p></div><div id="cprev"><b>We simplify shipping.</b><span>We pick, pack, handle customs, and get it delivered.</span></div></div>
+  </div></div>
+  <div class="in pad"><h2>Celebration palette</h2><p class="lead">For internal newsletters only: birthdays, milestones and profile cards. Never use these with customers.</p><div id="sw2" class="sw small"></div></div>
+</section>
+
+<section id="v-typography" class="view" hidden>
+  <div class="head"><div class="in"><h1>Typography</h1><p>One typeface everywhere: Inter. If it isn't available, use Helvetica.</p><div class="row"><a class="br-btn br-btn-primary" href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Get Inter</a></div></div></div>
+  <div class="in pad"><div id="type"></div>
+    <h2 class="mt">Overline</h2><p class="lead">The only place we use capitals. Same style in every section.</p>
+    <div class="two"><div class="ov" style="background:#005D69;color:#A8D8DD"><span class="br-overline">End-to-end support</span><code>#A8D8DD on dark</code></div><div class="ov" style="background:#F9FAFB;color:#599DA3"><span class="br-overline">End-to-end support</span><code style="color:#374151">#599DA3 on light</code></div></div>
+    <h2 class="mt">How we write</h2>
+    <div class="say"><p><b>State facts plainly.</b> "We simplify shipping."</p><p><b>Be specific.</b> "Bonded warehouses" says more than "world-class service".</p><p><b>Use sentence case.</b> Capitalize the first word and proper names only.</p><p><b>Keep buttons short.</b> "Get a quote", "Contact us", "Track package".</p></div>
+  </div>
+</section>
+
+<section id="v-graphics" class="view" hidden>
+  <div class="head"><div class="in"><h1 id="gname"></h1><p id="gnote"></p><div class="row"><button class="br-btn br-btn-primary" id="gzip">Download all</button><a class="br-btn br-btn-outline" id="gguide" href="#illustration-guide">How we draw them</a><a class="br-btn br-btn-outline" data-more href="https://drive.google.com/drive/folders/14h_cMmSEKR6j1kiYo2Z2A8lV3KN4r1SY?usp=drive_link" target="_blank" rel="noopener" hidden>More photos in Drive</a></div></div></div>
+  <div class="in pad"><p class="lead" id="glead">Click a preview for custom sizes, backgrounds and Figma.</p><div class="chips" id="ichips" role="group" aria-label="Illustration category" hidden></div><div class="grid g4" id="ggrid"></div><div id="gex" hidden>
+    <h2 class="mt">How to use them</h2><p class="lead">Examples based on our website, newsletters and emails. The pattern stays in the background, behind text, photos or cards.</p>
+    <div class="px">
+      <figure class="w"><div class="pxd pxh" style="background:url(assets/patterns/contour-primary-teal.svg) center/1440px auto"><div><span class="br-overline">Who we are</span><h3>Industry veterans in a global network</h3><p>For over 20 years, we have helped e-commerce brands ship across the world.</p></div><img src="assets/photos/thumbs/broad-reach-building.jpg" alt=""></div><figcaption><b>Page header</b><span>Primary teal. White text on one side, a photo on the other.</span></figcaption></figure>
+      <figure class="w"><div class="pxd pxn"><div class="pxm"><header style="background:url(assets/patterns/contour-primary-teal.svg) center/760px auto"><img src="assets/logos/broad-reach-logo-white.svg" alt=""><span class="br-overline">Quarter 0 · Issue 00</span><h3>Newsletter headline</h3><p>One sentence on what is in this issue.</p><i></i></header><section><b>Feature story</b><p>Lead with the biggest news of the quarter.</p></section></div><div class="pxm"><header style="background:url(assets/patterns/contour-primary-teal.svg) center/760px auto"><img src="assets/logos/broad-reach-logo-white.svg" alt=""><span class="br-overline">2027 rate update</span><h3>UPS ROW General Rate Increase</h3><p>Effective December 28, 2026</p><i></i></header><section><b>What's changing?</b><p>UPS has announced the following increases for 2027 within its network.</p></section></div></div><figcaption><b>Newsletter and email header</b><span>Primary teal, behind the header only. Keep the body white so it is easy to read. <a href="#newsletters">Get the templates</a></span></figcaption></figure>
+      <figure><div class="pxd pxt" style="background:url(assets/patterns/contour-faded-teal.svg) left center/680px auto"><span class="br-overline">Get a quote</span><h3>Request a shipping quote</h3><p>Ready to reduce shipping costs and improve delivery speed?</p></div><figcaption><b>Text-heavy section</b><span>Faded teal. Put text on the plain side, where there are no lines.</span></figcaption></figure>
+      <figure><div class="pxd pxb"><div style="background:url(assets/patterns/contour-deep-teal.svg) center/1000px auto"><h3>Need support? We're here to help!</h3><p>Our team replies within 24 hours.</p><span class="br-btn br-btn-primary">Get a quote</span></div></div><figcaption><b>Banner or call to action</b><span>Deep teal. For small banners and cards, not full sections.</span></figcaption></figure>
+      <figure><div class="pxd pxa"><div class="pxc" style="background:url(assets/patterns/contour-mid-teal.svg) center/620px auto"><img src="assets/logos/broad-reach-logo-white.svg" alt=""><i></i><b>Cross-border shipping</b></div><div class="pxc" style="background:url(assets/patterns/contour-ink.svg) center/620px auto"><img src="assets/logos/broad-reach-logo-white.svg" alt=""><i></i><b>Customs and duties</b></div><div class="pxc l" style="background:url(assets/patterns/contour-brand-yellow.svg) center/620px auto"><img src="assets/logos/broad-reach-logo-teal.svg" alt=""><i></i><b>Company news</b></div></div><figcaption><b>Article and post covers</b><span>Mid teal, ink or yellow. One color per topic. Use dark text and the teal logo on yellow and light teal.</span></figcaption></figure>
+      <figure><div class="pxd pxs"><div class="n" style="background:url(assets/patterns/contour-light-teal.svg) center/900px auto"><h3>Can't find an answer?</h3><p>Our team replies within 24 hrs.</p></div><div class="f" style="background:url(assets/patterns/contour-primary-teal.svg) center/1000px auto"><div><img data-vec="assets/illustrations/v2/accountability.svg" alt=""><h3>Accountability</h3><p>We keep our promises on price, strategy, and support.</p></div></div></div><figcaption><b>Note or card frame</b><span>Light teal for a quiet note. Primary teal as a frame around a white card.</span></figcaption></figure>
+    </div>
+    <h2 class="mt">Do and don't</h2>
+    <div class="px dd">
+      <figure><div class="pxd pxr" style="background:url(assets/patterns/contour-primary-teal.svg) center/1000px auto"><em>Do</em></div><figcaption><b>Crop it</b><span>Keep the lines thin and cut off what you don't need.</span></figcaption></figure>
+      <figure><div class="pxd pxr" style="background:url(assets/patterns/contour-primary-teal.svg) 40% 40%/4200px auto"><em class="n">Don't</em></div><figcaption><b>Enlarge it</b><span>The lines get heavy and compete with your text.</span></figcaption></figure>
+    </div>
+  </div><div class="more" data-more hidden><div><h2>Looking for something else?</h2><p>The full photo library is in Google Drive.</p></div><a class="br-btn br-btn-primary" href="https://drive.google.com/drive/folders/14h_cMmSEKR6j1kiYo2Z2A8lV3KN4r1SY?usp=drive_link" target="_blank" rel="noopener">Explore more photos</a></div></div>
+</section>
+
+<section id="v-illustration-guide" class="view" hidden>
+  <div class="head"><div class="in"><h1>Illustration guide</h1><p>How we draw Broad Reach illustrations, so every new one looks like part of the set.</p><div class="row"><button class="br-btn br-btn-primary" id="ilmd">Download ILLUSTRATIONS.md</button><a class="br-btn br-btn-outline" href="https://www.figma.com/design/8fRzsEG9dJZGQbIIXzw9Bv/2026-Brand-Guidlines?node-id=144-223" target="_blank" rel="noopener">Open in Figma</a></div></div></div>
+  <div class="in pad">
+    <h2>One object, one backing shape, one yellow accent</h2>
+    <p class="lead">Every illustration comes in two themes. The drawing is the same and only the colors change. Click a color to copy it.</p>
+    <div class="ig2">
+      <div class="igp"><div><img data-vec="assets/illustrations/v2/package-checklist.svg" alt="Dark teal box with a pale lid and a yellow check"></div><section><h3>For light backgrounds</h3><p>Use on white.</p><div class="igc"><button data-copy="#005D69"><i style="background:#005D69"></i><span><b>Main.</b> The object, and marks on yellow</span><code>#005D69</code></button><button data-copy="#D9E6E8"><i style="background:#D9E6E8"></i><span><b>Backing.</b> The second shape, such as a lid or page</span><code>#D9E6E8</code></button><button data-copy="#FFED50"><i style="background:#FFED50"></i><span><b>Accent.</b> The one thing to notice</span><code>#FFED50</code></button></div></section></div>
+      <div class="igp dk"><div><img data-vec="assets/illustrations/v2/package-checklist-on-dark.svg" alt="The same box in light teal with a mid teal lid"></div><section><h3>For dark backgrounds</h3><p>Use on primary teal or deep teal.</p><div class="igc"><button data-copy="#A8D8DD"><i style="background:#A8D8DD"></i><span><b>Main.</b> The object</span><code>#A8D8DD</code></button><button data-copy="#248791"><i style="background:#248791"></i><span><b>Backing.</b> The second shape</span><code>#248791</code></button><button data-copy="#FFED50"><i style="background:#FFED50"></i><span><b>Accent.</b> The one thing to notice</span><code>#FFED50</code></button></div></section></div>
+    </div>
+    <h2 class="mt">Do and don't</h2>
+    <div class="igr">
+<figure><div><span><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#005D69"/><rect x="28" y="44" width="184" height="42" fill="#D9E6E8"/><rect x="90" y="115" width="60" height="60" fill="#FFED50"/><path d="M104 145L116 157L137 132" stroke="#005D69" stroke-width="9"/></svg></span><span><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" rx="22" fill="#005D69"/><rect x="28" y="44" width="184" height="42" rx="22" fill="#D9E6E8"/><rect x="90" y="115" width="60" height="60" rx="22" fill="#FFED50"/><path d="M104 145L116 157L137 132" stroke="#005D69" stroke-width="9"/></svg></span></div><figcaption><b>Square corners.</b> Curves only where the real thing is round, like wheels and pins.</figcaption></figure>
+<figure><div><span><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#005D69"/><rect x="28" y="44" width="184" height="42" fill="#D9E6E8"/><circle cx="184" cy="60" r="34" fill="#FFED50"/><rect x="179" y="42" width="10" height="22" fill="#005D69"/><rect x="179" y="70" width="10" height="10" fill="#005D69"/></svg></span><span><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#D9E6E8" stroke="#005D69" stroke-width="10"/><rect x="28" y="44" width="184" height="42" fill="#D9E6E8" stroke="#005D69" stroke-width="10"/><circle cx="184" cy="60" r="34" fill="#FFED50" stroke="#005D69" stroke-width="10"/><rect x="179" y="42" width="10" height="22" fill="#005D69"/><rect x="179" y="70" width="10" height="10" fill="#005D69"/></svg></span></div><figcaption><b>No outlines.</b> Separate shapes with the backing color or a gap.</figcaption></figure>
+<figure><div><span><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><path d="M44 40H196V220H44V40Z" fill="#005D69"/><path d="M84 20H156V60H84V20Z" fill="#D9E6E8"/><path d="M80 136L110 166L164 108" stroke-width="20" stroke="#FFED50"/></svg></span><span><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="20" y="60" width="90" height="150" fill="#005D69"/><rect x="120" y="30" width="100" height="120" fill="#D9E6E8"/><rect x="132" y="46" width="70" height="5" fill="#005D69"/><rect x="132" y="58" width="70" height="5" fill="#005D69"/><rect x="132" y="70" width="70" height="5" fill="#005D69"/><rect x="132" y="82" width="70" height="5" fill="#005D69"/><rect x="132" y="94" width="70" height="5" fill="#005D69"/><rect x="132" y="106" width="70" height="5" fill="#005D69"/><rect x="32" y="76" width="14" height="12" fill="#FFED50"/><rect x="32" y="100" width="14" height="12" fill="#FFED50"/><rect x="32" y="124" width="14" height="12" fill="#FFED50"/><rect x="56" y="76" width="14" height="12" fill="#FFED50"/><rect x="56" y="100" width="14" height="12" fill="#FFED50"/><rect x="56" y="124" width="14" height="12" fill="#FFED50"/><rect x="80" y="76" width="14" height="12" fill="#FFED50"/><rect x="80" y="100" width="14" height="12" fill="#FFED50"/><rect x="80" y="124" width="14" height="12" fill="#FFED50"/><rect x="34" y="160" width="60" height="50" fill="#D9E6E8"/><rect x="120" y="160" width="46" height="46" fill="#FFED50"/><rect x="174" y="170" width="46" height="36" fill="#005D69"/><rect x="186" y="170" width="10" height="12" fill="#FFED50"/><path d="M110 140L150 160M170 150L200 170" stroke="#005D69" stroke-width="4"/></svg></span></div><figcaption><b>Keep it simple.</b> One object, made of two to five solid shapes. No small loose pieces.</figcaption></figure>
+<figure><div><span><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><path d="M28 36H119L203 123L115 211L28 127Z" fill="#005D69"/><circle cx="60" cy="68" r="12" fill="#D9E6E8"/><g transform="translate(112 122) rotate(-45) scale(1.15)"><path d="M10 -9C8 -14 4 -16 0 -16C-6 -16 -10 -13 -10 -8C-10 3 10 -3 10 8C10 13 6 16 0 16C-6 16 -9 13 -11 8M0 -23V23" stroke="#FFED50" stroke-width="6"/></g></svg></span><span><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><path d="M28 36H119L203 123L115 211L28 127Z" fill="#005D69"/><circle cx="60" cy="68" r="12" fill="#D9E6E8"/><g transform="translate(139 142) rotate(-45) scale(1.5)"><path d="M10 -9C8 -14 4 -16 0 -16C-6 -16 -10 -13 -10 -8C-10 3 10 -3 10 8C10 13 6 16 0 16C-6 16 -9 13 -11 8M0 -23V23" stroke="#FFED50" stroke-width="6"/></g></svg></span></div><figcaption><b>Give details room.</b> Center a symbol, with even space to its neighbors.</figcaption></figure>
+<figure><div><span><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><path d="M48 190H182V132H60V74H170" stroke="#D9E6E8" stroke-width="20"/><rect x="28" y="170" width="40" height="40" fill="#005D69"/><rect x="160" y="50" width="48" height="48" fill="#FFED50"/></svg></span><span><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><path d="M48 190H150C196 190 196 132 150 132H100C54 132 54 74 100 74H170" stroke="#D9E6E8" stroke-width="20" stroke-linecap="round"/><circle cx="48" cy="190" r="22" fill="#005D69"/><circle cx="184" cy="74" r="26" fill="#FFED50"/></svg></span></div><figcaption><b>Flat ends on lines.</b> Sharp joins too. Routes turn at right angles.</figcaption></figure>
+<figure><div><span class="t"><em>Do</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#A8D8DD"/><rect x="28" y="44" width="184" height="42" fill="#248791"/><rect x="90" y="115" width="60" height="60" fill="#FFED50"/><path d="M104 145L116 157L137 132" stroke="#005D69" stroke-width="9"/></svg></span><span class="t"><em class="n">Don't</em><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#005D69"/><rect x="28" y="44" width="184" height="42" fill="#D9E6E8"/><rect x="90" y="115" width="60" height="60" fill="#FFED50"/><path d="M104 145L116 157L137 132" stroke="#005D69" stroke-width="9"/></svg></span></div><figcaption><b>Match the background.</b> Light art on teal. Dark art disappears there.</figcaption></figure>
+    </div>
+    <h2 class="mt">Keep yellow visible on dark backgrounds</h2>
+    <p class="lead">Thin yellow details get lost on light teal. When one sits directly on the object, swap the main and backing colors so it lands on mid teal. About half the set does this.</p>
+    <div class="ig2">
+      <div class="igp dk"><div><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#248791"/><rect x="28" y="44" width="184" height="42" fill="#A8D8DD"/><path d="M88 178H160V130H108" stroke="#FFED50" stroke-width="14"/><path d="M112 104V156L74 130Z" fill="#FFED50"/></svg></div><section><h3>Do: swap the two teals</h3><p>The arrow stands out on mid teal.</p></section></div>
+      <div class="igp dk"><div><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="40" y="86" width="160" height="118" fill="#A8D8DD"/><rect x="28" y="44" width="184" height="42" fill="#248791"/><path d="M88 178H160V130H108" stroke="#FFED50" stroke-width="14"/><path d="M112 104V156L74 130Z" fill="#FFED50"/></svg></div><section><h3>Don't: thin yellow on light teal</h3><p>The arrow fades into the box.</p></section></div>
+    </div>
+    <h2 class="mt">Reuse these parts</h2>
+    <p class="lead">Start from an approved part before drawing a new one.</p>
+    <div class="igs"><figure><img data-vec="assets/illustrations/v2/parcel.svg" alt=""><b>Closed box</b></figure><figure><img data-vec="assets/illustrations/v2/package-consolidation.svg" alt=""><b>Open box</b></figure><figure><img data-vec="assets/illustrations/v2/canada-locations.svg" alt=""><b>Pin</b></figure><figure><img data-vec="assets/illustrations/v2/delivery-tracking.svg" alt=""><b>Truck</b></figure><figure><img data-vec="assets/illustrations/v2/bonded-warehousing.svg" alt=""><b>Building</b></figure><figure><img data-vec="assets/illustrations/v2/document.svg" alt=""><b>Document</b></figure><figure><img data-vec="assets/illustrations/v2/duties-prepaid.svg" alt=""><b>Yellow check: done</b></figure><figure><img data-vec="assets/illustrations/v2/handling-alert.svg" alt=""><b>Yellow triangle: warning</b></figure></div>
+    <h2 class="mt">Show a before and after</h2>
+    <p class="lead">Draw the same object twice. The "after" is the bolder one.</p>
+    <div class="ig2">
+      <div class="igp"><div><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="30" y="92" width="136" height="108" fill="#D9E6E8"/><rect x="18" y="54" width="160" height="38" fill="#005D69"/><g transform="translate(98 144) scale(1.25)"><path d="M10 -9C8 -14 4 -16 0 -16C-6 -16 -10 -13 -10 -8C-10 3 10 -3 10 8C10 13 6 16 0 16C-6 16 -9 13 -11 8M0 -24V24" stroke="#005D69" stroke-width="6"/></g><circle cx="184" cy="58" r="28" fill="#FFED50"/><rect x="180" y="42" width="8" height="19" fill="#005D69"/><rect x="180" y="66" width="8" height="8" fill="#005D69"/></svg></div><section><h3>Before</h3><p>Pale object, with a yellow ! or ? circle.</p></section></div>
+      <div class="igp"><div><svg viewBox="0 0 240 240" fill="none" aria-hidden="true"><rect x="30" y="92" width="136" height="108" fill="#005D69"/><rect x="18" y="54" width="160" height="38" fill="#D9E6E8"/><g transform="translate(98 144) scale(1.25)"><path d="M10 -9C8 -14 4 -16 0 -16C-6 -16 -10 -13 -10 -8C-10 3 10 -3 10 8C10 13 6 16 0 16C-6 16 -9 13 -11 8M0 -24V24" stroke="#D9E6E8" stroke-width="6"/></g><rect x="158" y="32" width="52" height="52" fill="#FFED50"/><path d="M170 59L180 69L199 47" stroke="#005D69" stroke-width="8"/></svg></div><section><h3>After</h3><p>Dark teal object, with a yellow check square.</p></section></div>
+    </div>
+    <h2 class="mt">Pick an object people recognize</h2>
+    <p class="lead">If it needs a label to make sense, choose another object. These were misread and redrawn.</p>
+    <div class="tw"><table class="num"><thead><tr><th>Meant to be</th><th>Looked like</th><th>What we did</th></tr></thead><tbody>
+      <tr><th>Signature</th><td>A heartbeat line</td><td>Drew loose, looping handwriting</td></tr>
+      <tr><th>Flame</th><td>A crown</td><td>Used one teardrop flame</td></tr>
+      <tr><th>Damaged parcel</th><td>An electrical warning</td><td>Ran a jagged crack down the whole box</td></tr>
+      <tr><th>Map of Canada</th><td>A shapeless blob</td><td>Used a pin with a maple leaf</td></tr></tbody></table></div>
+    <h2 class="mt">Size and spacing</h2>
+    <div class="tw"><table class="num"><tbody>
+      <tr><th>Canvas</th><td>240 × 240, transparent background</td></tr>
+      <tr><th>Artwork</th><td>180 to 224 on its longest side, filling the canvas</td></tr>
+      <tr><th>Margin</th><td>At least 8, ideally 12 or more</td></tr>
+      <tr><th>Lines</th><td>10 to 28 thick</td></tr>
+      <tr><th>Tilt</th><td>None. Everything sits straight</td></tr>
+      <tr><th>Smallest use</th><td>48 px</td></tr></tbody></table></div>
+    <h2 class="mt">Make a new one with Claude</h2>
+    <ol class="igl"><li><b>Check the set first.</b> Your topic may already be on the <a href="#illustrations">Illustrations page</a>.</li><li><b>Download the guide.</b> Get ILLUSTRATIONS.md from the top of this page and attach it to a Claude chat.</li><li><b>Paste this request</b> and fill in the topic.</li><li><b>Send the result to Hamy</b> for approval. New illustrations join the set only after that.</li></ol>
+    <div class="igq"><p id="ilprompt">Draw a new Broad Reach illustration for: [your topic].
+Follow the attached ILLUSTRATIONS.md exactly. First tell me the one object you will draw and why people will recognize it.
+Then make two SVG files from the same drawing, one for light backgrounds and one for dark, and show me both on white and on #005D69, at full size and at 48 px.
+Go through the final check in the guide and fix anything that fails before you show me.</p><div class="row"><button class="br-btn br-btn-primary" data-prompt="ilprompt">Copy request</button></div></div>
+    <h2 class="mt">Before you use one</h2>
+    <ol class="igl"><li>Use one illustration per slide, card or post.</li><li>Don't recolor, outline, crop or add a shadow.</li><li>Fragile, hazardous and temperature-sensitive goods, and insurance, come from website questions. Check that we offer the service before promoting it.</li></ol>
+  </div>
+</section>
+
+<section id="v-design-system" class="view" hidden>
+  <div class="head"><div class="in"><h1>Design system</h1><p>Every rule behind brdrch.com in one place. Designers and developers build from this.</p><div class="row"><button class="br-btn br-btn-primary" id="mddl">Download DESIGN_SYSTEM.md</button><a class="br-btn br-btn-outline" href="https://www.figma.com/design/HWRQ8hfy8o7nBbkQCyjz0X/2026-2027---brdrch.com-revamped?node-id=3-2" target="_blank" rel="noopener">Open in Figma</a></div></div></div>
+  <div class="in pad">
+    <div class="bar"><h2>Colors</h2><div class="row"><button class="br-btn br-btn-outline" data-tok="css">Copy CSS</button><a class="br-btn br-btn-outline" href="#color">All color rules</a></div></div>
+    <div class="qc dsc" id="dscolors"></div>
+    <div class="bar mt"><h2>Type</h2><div class="row"><a class="br-btn br-btn-outline" href="#typography">All type styles</a></div></div>
+    <div class="tw"><table class="num"><thead><tr><th>Style</th><th>Weight</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead><tbody><tr><th>Hero heading</th><td>Semi Bold</td><td>48 / 56</td><td>40</td><td>32</td></tr><tr><th>Section heading</th><td>Semi Bold</td><td>40 / 48</td><td>30</td><td>28</td></tr><tr><th>Card title</th><td>Semi Bold</td><td>24 / 32</td><td>24 / 32</td><td>24 / 32</td></tr><tr><th>Body</th><td>Regular</td><td>16 / 24</td><td>16 / 24</td><td>16 / 24</td></tr><tr><th>Overline</th><td>Semi Bold, uppercase</td><td>14 / 20</td><td>14 / 20</td><td>14 / 20</td></tr></tbody></table></div>
+    <h2 class="mt">Spacing</h2><p class="lead">Pixels. Use these steps for every gap and padding.</p><div id="space" class="space"></div>
+    <h2 class="mt">Corners</h2><div id="radii" class="radii"></div>
+    <h2 class="mt">Screen sizes</h2>
+    <div class="tw"><table class="num"><thead><tr><th>Pattern</th><th>Desktop 1440</th><th>Tablet 768</th><th>Mobile 390</th></tr></thead><tbody><tr><th>Side padding</th><td>96, content 1248 wide</td><td>40</td><td>24</td></tr><tr><th>Section padding</th><td>96</td><td>Up to 72</td><td>56</td></tr><tr><th>Navigation</th><td>Full, with dropdowns</td><td>Menu button</td><td>Menu button</td></tr><tr><th>Card grids</th><td>3 to 5 across</td><td>2 across</td><td>Stacked, or a scrolling row with arrows</td></tr><tr><th>Metrics</th><td>In a row</td><td>In a row</td><td>Stacked</td></tr></tbody></table></div>
+    <h2 class="mt">Rules</h2>
+    <table><tbody><tr><th>Primary button</th><td>One yellow button per section</td></tr><tr><th>Full-width sections</th><td>Primary teal, never the deep teals</td></tr><tr><th>Cards</th><td>Separate with borders and backgrounds, not shadows</td></tr><tr><th>Card colors in a row</th><td>Light to dark, left to right</td></tr><tr><th>Icons</th><td>Flat, in teal, light teal and yellow</td></tr><tr><th>Illustrations</th><td>One object, one backing shape, one yellow accent. Square corners, no outlines. <a href="#illustration-guide">See the guide</a></td></tr><tr><th>Contour pattern</th><td>Crop it to fit. Never enlarge it.</td></tr><tr><th>Touch targets</th><td>At least 44 px</td></tr><tr><th>Footer</th><td>Always includes "An Asendia Company"</td></tr></tbody></table>
+    <h2 class="mt">Components</h2><p class="lead">Working examples with code to copy.</p><div class="chips" id="dscomps"></div>
+  </div>
+</section>
+
+<section id="v-website" class="view" hidden>
+  <div class="head"><div class="in"><h1>UI components</h1><p>The building blocks of brdrch.com, working and ready to copy.</p><div class="row"><button class="br-btn br-btn-primary" id="cssdl">Download components.css</button></div></div></div>
+  <div class="in pad"><div class="chips" id="cchips" role="group" aria-label="Component type"></div><div id="comps" class="mt2"></div></div>
+</section>
+
+<section id="v-presentation" class="view" hidden>
+  <div class="head"><div class="in"><h1>Presentation</h1><p>A branded slide template for any project. Download it and replace the sample text.</p><div class="row"><button class="br-btn br-btn-primary" data-file="files/broad-reach-presentation-template.pptx">Download template</button></div></div></div>
+  <div class="in pad"><div class="slides" id="slides"></div>
+    <div class="panel mt2 howto"><h2>How to use it</h2><dl>
+      <div><dt>Google Slides</dt><dd>Upload the file to Google Drive, then open it with Google Slides.</dd></div>
+      <div><dt>PowerPoint</dt><dd>Install <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Inter</a> first so the text matches.</dd></div>
+      <div><dt>Add a slide</dt><dd>Duplicate one you like, or pick a layout when you add a new slide. Eight have a photo built in.</dd></div>
+      <div><dt>What you edit</dt><dd>Text, photos and charts. The logo and backgrounds stay locked.</dd></div>
+    </dl></div>
+    <p class="fine" data-also="presentation" hidden></p></div>
+</section>
+
+<section id="v-projects" class="view" hidden>
+  <div class="head"><div class="in"><h1>Projects</h1><p>Everything you need to run a project yourself: AI agent instructions, templates and reference files.</p></div></div>
+  <div class="in pad"><p class="lead" id="pnote" hidden>New projects start private, so only you can see them. Switch one to Public to share it with everyone who can open the hub.</p><div id="pchips" class="chips" role="group" aria-label="Project type"></div><div id="plist" class="plist"></div></div>
+</section>
+
+<section id="v-project" class="view" hidden></section>
+
+<section id="v-newsletters" class="view" hidden>
+  <div class="head"><div class="in"><h1>Newsletters</h1><p>Emails to clients and the internal newsletter, all built in Mailchimp.</p></div></div>
+  <div class="in pad"><h2>Starter templates</h2><p class="lead">Each .zip holds the HTML and its images. In Mailchimp, choose Code your own, then Import zip.</p><div class="grid g2"><div id="emails"></div><div id="news"></div></div>
+    <h2 class="mt">Client newsletters</h2><p class="lead">Rate changes, service notices and policy updates.</p><div class="grid g2" id="email-ex"></div>
+    <h2 class="mt">Internal newsletters</h2><p class="lead">Quarterly news for employees. Write for coworkers, not customers.</p><div class="grid g2" id="news-ex"></div>
+    <h2 class="mt">Survey banner</h2><div class="grid g2" data-grid="newsletter"></div></div>
+</section>
+
+<section id="v-website-pages" class="view" hidden>
+  <div class="head"><div class="in"><h1>Website page designs</h1><p>Every brdrch.com layout. Click a page to scroll through it on desktop, tablet and mobile.</p><div class="row"><a class="br-btn br-btn-primary" href="https://brdrch.com" target="_blank" rel="noopener">Visit the live site</a></div></div></div>
+  <div class="in pad"><p class="lead">These are designs, so some text and quotes are samples. For approved wording, use the live site.</p><div id="site"></div></div>
+</section>
+
+<section id="v-social" class="view" hidden>
+  <div class="head"><div class="in"><h1>Social posts</h1><p>LinkedIn posts, 1080 × 1350, each in light and teal.</p><div class="row"><button class="br-btn br-btn-primary" data-zip="posts">Download all</button></div></div></div>
+  <div class="in pad"><p class="lead">Ready to use. Pick light or teal on each card, then download it as SVG or PNG. Click a preview to open it in Figma.</p><div class="grid g4 posts" data-grid="posts"></div></div>
+</section>
+
+<section id="v-banners" class="view" hidden>
+  <div class="head"><div class="in"><h1>LinkedIn banners</h1><p>Company and personal headers, ready to upload. The Indeed header is here too.</p></div></div>
+  <div class="in pad"><div class="grid g1" data-grid="banners"></div></div>
+</section>
+
+<section id="v-business-cards" class="view" hidden>
+  <div class="head"><div class="in"><h1>Business cards</h1><p>Two fronts, one shared back. Print from the Illustrator files, not from these previews.</p><div class="row"><a class="br-btn br-btn-primary" href="https://drive.google.com/drive/folders/19mIgXjoJt9_cCNTt2j2LPyTablvZSEY3" target="_blank" rel="noopener">Open print files</a></div></div></div>
+  <div class="in pad"><div class="grid g2" data-grid="cards"></div><p class="fine">The print files need a Broad Reach Google login.</p></div>
+</section>
+
+
+<section id="v-results" class="view" hidden><div class="head"><div class="in"><h1 id="rh">Results</h1></div></div><div class="in pad"><div class="chips" id="rlinks"></div><div class="grid g4" id="rgrid"></div><div class="grid g4 mt2" id="rview"></div><div id="none" hidden><p class="lead">It may not be on the hub yet. Email Hamy on the design team to request it.</p><button class="br-btn br-btn-primary" data-copy="hamy@brdrch.com" data-mailto aria-label="Copy hamy@brdrch.com" title="Click to copy">hamy@brdrch.com<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V6a2 2 0 012-2h9v1"/></svg></button></div></div></section>
+</main>
+</div>
+
+<dialog id="dlg" aria-labelledby="d-name"><button class="x" id="d-x" aria-label="Close">×</button>
+  <div class="dprev" id="d-prev"><img id="d-img" alt=""></div>
+  <div class="dctl"><h2 id="d-name"></h2><p id="d-info"></p>
+    <label for="d-w">Width in pixels</label><input id="d-w" type="number" min="16" max="6000" inputmode="numeric">
+    <label for="d-bg">Background</label><select id="d-bg"><option value="">Transparent (JPEG gets a solid color)</option><option value="#FFFFFF">White</option><option value="#005D69">Primary teal</option><option value="#D9E6E8">Light teal</option><option value="#111827">Ink</option></select>
+    <div class="row"><button class="br-btn br-btn-primary" id="d-svg">SVG</button><button class="br-btn br-btn-primary" id="d-png">PNG</button><button class="br-btn br-btn-primary" id="d-jpg">JPEG</button></div>
+    <div class="row" id="d-fig"><button class="br-btn br-btn-outline" id="d-copy">Copy for Figma</button><a class="br-btn br-btn-outline" id="d-open" target="_blank" rel="noopener">Open in Figma</a></div>
+    <p class="fine" id="d-figfile"></p>
+  </div>
+</dialog>
+<dialog id="hist" aria-labelledby="hist-t"><div class="vh"><h2 id="hist-t">Brand updates</h2><button class="br-btn br-btn-primary" id="ucsv">Export CSV</button><button class="x" id="ux" aria-label="Close">×</button></div>
+  <div class="vb" tabindex="0"><p id="ucount"></p><table><thead><tr><th scope="col">Date</th><th scope="col">Activity</th></tr></thead><tbody id="ulist"></tbody></table></div></dialog>
+<dialog id="vw" aria-labelledby="vw-t"><div class="vh"><h2 id="vw-t"></h2><div class="chips" id="vw-d" role="group" aria-label="Screen size"></div><a class="br-btn br-btn-outline" id="vw-f" target="_blank" rel="noopener">Open in Figma</a><button class="br-btn br-btn-outline" id="vw-cp" hidden>Copy text</button><button class="br-btn br-btn-primary" id="vw-dl" hidden>Download</button><button class="x" id="vw-x" aria-label="Close">×</button></div>
+  <div class="vb" id="vw-b" tabindex="0"><img id="vw-i" alt=""><article id="vw-m" hidden></article></div></dialog>
+<div id="fmt" popover role="group"></div>
+<div id="toast" role="status"></div>
+<script src="vendor/jszip.min.js"></script>
+<script src="components.js"></script>
+<script src="vectors.js"></script>
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
