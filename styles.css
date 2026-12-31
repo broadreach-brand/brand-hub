@@ -99,7 +99,7 @@ input,select,textarea{width:100%;min-height:46px;padding:10px 14px;border:1px so
 .help .br-btn{font-size:14px;gap:6px;padding-inline:8px}.help svg{width:18px!important}@media(max-width:640px){.top{gap:8px}}
 /* ---------- design viewer ---------- */
 .vt .pv{height:230px!important;padding:0!important}.vt .pv img{width:100%;height:100%;object-fit:cover;object-position:top}.vt small{font-size:13px}.g4 .vt .pv{height:170px!important}
-.chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:99px;background:#D9E6E8;color:#005D69;font-weight:600;font-size:14px;text-decoration:none}#rlinks:not(:empty){margin-bottom:20px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:99px;background:#D9E6E8;color:#005D69;font-weight:600;font-size:14px;text-decoration:none}#rout>section+section{margin-top:36px}#rout .gh{margin:0 0 14px}#rout .sw{margin:0}
 #vw[open]{display:flex;flex-direction:column;width:min(1100px,calc(100vw - 24px));height:92vh;overflow:hidden}
 .vh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px 68px 14px 20px;border-bottom:1px solid #E5E7EB}.vh h2{margin-right:auto}.vh .br-btn{min-height:44px;padding:8px 18px;font-size:14px}
 .vb{flex:1;overflow-y:auto;background:#EEF4F5;padding:24px;text-align:center}.vb img{display:inline-block;height:auto;border:1px solid #CCD6DB;border-radius:8px;background:#fff}.vb .desktop,.vb .header{width:min(860px,100%)}.vb .tablet{width:min(480px,100%)}.vb .mobile{width:min(300px,100%)}
@@ -226,3 +226,4 @@ button.lnk{border:0;background:none;padding:0;cursor:pointer;font-family:inherit
 @media(max-width:480px){.pxa{grid-template-columns:minmax(0,1fr)}.pxc{min-height:0}.pxc i{margin-top:24px}}
 
 .howto dl div{grid-template-columns:140px 1fr!important}
+#rout .vt .pv:has(img[src*="/slides/"]){height:auto!important;aspect-ratio:16/9}

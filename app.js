@@ -77,7 +77,7 @@ const mdHtml=t=>{const inl=x=>inlBase(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');l
 const openDoc=async(f,n)=>{try{const t=await(await get(f)).text();docMode(true);$('#vw-t').textContent=n;$('#vw-m').innerHTML=mdHtml(t);$('#vw-dl').dataset.file=$('#vw-cp').dataset.textfile=f;if(!vw.open)vw.showModal();$('#vw-b').scrollTop=0}catch{toast('Could not open that. Try the download.')}};
 const openView=x=>{docMode(false);seen=x;$('#vw-t').textContent=x.name;$('#vw-d').innerHTML=x.views.length>1?x.views.map((v,i)=>`<button data-look="${i}">${v[0]}</button>`).join(''):'';if(!vw.open)vw.showModal();look(0)};
 $('#vw-x').onclick=()=>vw.close();vw.onclick=e=>{if(e.target===vw)vw.close()};
-$('#slides').innerHTML=['Cover','Agenda','Section','Photo and text, teal','Photo and text, light','Photo in frame','Key message','Key numbers','Two options','Timeline','Chart','Questions'].map((n,i)=>`<img src="assets/slides/slide-${i+1}.jpg" alt="${n} slide" width="960" height="540" loading="lazy">`).join('');
+$('#slides').innerHTML=SLIDES.map(([n],i)=>`<img src="assets/slides/slide-${i+1}.jpg" alt="${n} slide" width="960" height="540" loading="lazy">`).join('');
 // ---------- color
 const rgb=h=>[0,2,4].map(i=>parseInt(h.slice(i,i+2),16));
 const sw=([n,h,u])=>`<div><i style="background:#${h}"></i><section><b>${n}</b><p>${u}</p><span class="cp"><button data-copy="#${h}">#${h}</button><button data-copy="rgb(${rgb(h).join(', ')})">${rgb(h).join(' ')}</button></span></section></div>`;
@@ -182,7 +182,43 @@ new ResizeObserver(()=>document.documentElement.style.setProperty('--ban',$('#up
 const show=v=>{const g=SETS[v];if(g){if(set!==v)ig=-1;set=v;drawSet()}const pj=PROJECTS.find(p=>'project-'+p.id===v);if(pj)drawProject(pj);$$('.view').forEach(s=>s.hidden=s.id!=='v-'+(g?'graphics':pj?'project':v));$$('#nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(v==='home')drawRecent();const pt=v==='results'?'Search':$('.view:not([hidden]) h1')?.textContent;document.title=(v==='home'||!pt?'':pt+' | ')+'Broad Reach brand hub';if(v==='website')fit();};
 const route=()=>{const v=here(),n=groupOf(v);$('#q').value='';show(v);$$('.cat').forEach(b=>b.classList.toggle('on',b.dataset.cat?b.dataset.cat===n:b.hash==='#'+v));if(hold){hold=false;panel(n)}else{menu(false);panel(wide.matches&&keep?n:'')}scrollTo(0,0)};addEventListener('hashchange',()=>{if(dlg.open)dlg.close();if(vw.open)vw.close();route()});
 $('#comps').addEventListener('click',e=>{if(e.target.closest('.demo a'))e.preventDefault()});$('#comps').addEventListener('submit',e=>e.preventDefault());
-$('#q').oninput=e=>{const q=e.target.value.trim().toLowerCase();if(!q)return show(here());show('results');const has=t=>q.split(/\s+/).every(w=>t.toLowerCase().includes(w)),r=ASSETS.filter(x=>!x.dark&&!x.old&&has(x.name+' '+x.cat+' '+x.tags)),vs=VIEWS.filter(x=>has(x.name+' '+x.tags)),ls=$$('#nav a').filter(a=>has(a.innerText+a.textContent+' '+a.closest('[data-group]').dataset.group+' '+(PROJECTS.find(p=>a.hash==='#project-'+p.id)?.tags||''))),cs=COMPONENTS.filter(c=>has(c.name+' '+(c.k||'')+' component ui '+G[c.g])),n=r.length+vs.length+ls.length+cs.length;$('#rh').textContent=n?`${n} result${n>1?'s':''} for "${e.target.value.trim()}"`:`Nothing found for "${e.target.value.trim()}"`;$('#rgrid').innerHTML=r.map(tile).join('');$('#rview').innerHTML=vs.map(viewTile).join('');$('#rlinks').innerHTML=ls.map(a=>`<a href="${a.hash}">Go to ${a.querySelector('span').textContent}</a>`).join('')+cs.map(c=>`<button data-cg="${c.g}">${c.name}</button>`).join('');$('#none').hidden=!!n};
+// Search: every word must match. Names count more than search words, and words that mean the same (SYN) count less. If nothing matches, the closest spelling is tried.
+const stem=w=>w.length<4?w:w.replace(/ies$/,'y').replace(/(x|ch|sh|ss)es$/,'$1').replace(/([^s])s$/,'$1'),words=t=>t.toLowerCase().normalize('NFKD').replace(/[^\w#&]+/g,' ').split(/[\s_]+/).filter(Boolean),SMALL=new Set('the a an of for and with in on to my our'.split(' '));
+const CATW={posts:'social post linkedin template',banners:'linkedin banner template',newsletter:'newsletter email banner',cards:'business card template print',logos:'logo',photos:'photo','line-icons':'line icon','icon-tiles':'icon tile',illustrations:'illustration',flags:'flag country',patterns:'pattern background',maps:'map',trucks:'truck cut-out'};
+let INDEX=null;
+const index=()=>{const E=(type,x,name,tags)=>({type,x,name:words(name),tags:words(tags||'')});return[
+  ...COLOURS.map(c=>E('color',c,c[0],'color #'+c[1]+' '+c[1]+' '+c[2])),
+  E('file',null,'Presentation template','google slides pptx download town hall deck'),...SLIDES.map((s,i)=>E('slide',i,s[0],s[1]+' presentation slide template')),
+  ...EMAILS.map(m=>E('mail',m,m[0],m[1]+' email template html')),...NEWS.map(m=>E('mail',m,m[0],m[1]+' email newsletter template html')),
+  ...ASSETS.filter(x=>!x.dark&&!x.old).map(x=>E('asset',x,label(x),x.tags+' '+(CATW[x.cat]||x.cat)+' '+(x.grp||''))),
+  ...VIEWS.map(x=>E('view',x,x.name,x.tags+' '+x.note)),...COMPONENTS.map(c=>E('comp',c,c.name,(c.k||'')+' component ui website '+G[c.g]))]};
+const pages=()=>$$('#nav a').map(a=>{const h=a.hash.slice(1),p=PROJECTS.find(p=>h==='project-'+p.id);return{type:'page',x:a,name:words(a.querySelector('span').textContent),tags:words((PAGE_WORDS[h]||'')+' '+a.closest('[data-group]').dataset.group+' '+(p?p.tags+' project':''))}});
+const rank=(e,ws)=>{let s=0;for(const w of ws){const t=stem(w),like=(SYN.find(g=>g.some(x=>stem(x)===t))||[]).map(stem),hit=(l,f)=>l.some(f);
+  const v=hit(e.name,n=>stem(n)===t)?10:hit(e.name,n=>n.startsWith(t))?8:hit(e.tags,n=>n.startsWith(t))?5:hit(e.name,n=>like.includes(stem(n)))?4:hit(e.tags,n=>like.includes(stem(n)))?3:0;if(!v)return 0;s+=v}return s};
+const far=(a,b)=>{let r=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let k=1;k<=b.length;k++)n[k]=Math.min(r[k]+1,n[k-1]+1,r[k-1]+(a[i-1]!==b[k-1]));r=n}return r[b.length]};
+const spell=(w,all)=>{if(w.length<4)return w;let best=w,m=w.length>6?3:2;for(const v of all){if(Math.abs(v.length-w.length)>=m||v.length<4)continue;const n=far(w,v);if(n<m){m=n;best=v}}return best};
+const fileCard=()=>`<article class="as vt"><a class="pv" href="#presentation" aria-label="Open Presentation"><img src="assets/slides/slide-1.jpg" alt=""></a><div class="ft"><span><b>Presentation template</b><br><small>12 slides, .pptx</small></span><span class="fm"><button data-file="files/broad-reach-presentation-template.pptx">Download</button></span></div></article>`;
+const slideCard=i=>`<article class="as vt"><a class="pv" href="#presentation" aria-label="Open ${esc(SLIDES[i][0])} slide"><img src="assets/slides/slide-${i+1}.jpg" alt="" loading="lazy"></a><div class="ft"><span><b>${esc(SLIDES[i][0])} slide</b><br><small>In the presentation template</small></span></div></article>`;
+const goTo=a=>`<a href="${a.hash}">${esc(a.querySelector('span').textContent)}</a>`;
+$('#q').oninput=e=>{const raw=e.target.value.trim();if(!raw)return show(here());show('results');INDEX??=index();
+  const all=[...pages(),...INDEX],find=ws=>all.map(x=>[rank(x,ws),x]).filter(r=>r[0]).sort((a,b)=>b[0]-a[0]);
+  let ws=words(raw);const big=ws.filter(w=>!SMALL.has(w));if(big.length)ws=big;let r=ws.length?find(ws):[],said=raw;
+  if(!r.length&&ws.length>1&&(r=find([ws.join('')])).length)ws=[ws.join('')]; // "power point"
+  if(!r.length&&ws.length){const voc=new Set([...SYN.flat(),...all.flatMap(x=>[...x.name,...x.tags])]),fix=ws.map(w=>spell(w,voc));if(fix.join()!==ws.join()&&(r=find(fix)).length){said=fix.join(' ');ws=fix}}
+  const of=(...t)=>r.filter(x=>t.includes(x[1].type)).map(x=>x[1]),n=r.length,sec=(h,b,c)=>b?`<section><h2 class="gh">${h}</h2><div class="${c}">${b}</div></section>`:'';
+  $('#rh').textContent=n?`${n} result${n>1?'s':''} for "${said}"`:`Nothing found for "${raw}"`;
+  const pg=of('page').map(x=>x.x),as=of('asset').map(x=>x.x),on=new Set(pg.map(a=>a.hash.slice(1)));
+  const also=n&&ALSO.find(([k])=>ws.some(w=>(SYN.find(g=>g.includes(k))||[k]).some(x=>stem(x)===stem(w))));
+  const more=also?also[2].filter(h=>!on.has(h)).map(h=>$(`#nav a[href="#${h}"]`)).filter(Boolean):[];
+  $('#rout').innerHTML=sec('Pages',pg.map(goTo).join(''),'chips')
+    +sec('Templates',of('file','slide','mail').map(({type,x})=>type==='file'?fileCard():type==='slide'?slideCard(x):mailTile(x)).join(''),'grid g4')
+    +sec('Colors',of('color').map(x=>sw(x.x)).join(''),'sw')
+    +sec('Photos',as.filter(x=>x.photo).map(tile).join(''),'grid g3 photos')
+    +sec('Graphics and assets',as.filter(x=>!x.photo).map(tile).join(''),'grid g4')
+    +sec('Designs to look at',of('view').map(x=>viewTile(x.x)).join(''),'grid g4')
+    +sec('Website components',of('comp').map(({x})=>`<button data-cg="${x.g}">${esc(x.name)}</button>`).join(''),'chips')
+    +sec(also?`Also useful for ${also[1]}`:'',more.map(goTo).join(''),'chips');
+  $('#none').hidden=!!n};
 refresh();route();
 // load projects. Someone who is not the owner gets an empty answer for projects, so they only ever receive the public ones
 (async()=>{const slow=setTimeout(()=>{if(pstate==='wait'){pstate='fail';drawProjects()}},10000),fail=()=>{clearTimeout(slow);if(pstate!=='ok'){pstate='fail';drawProjects()}};
