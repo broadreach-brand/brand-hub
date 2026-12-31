@@ -1,18 +1,19 @@
 // ---- BRAND UPDATES: every change to the brand, newest first. The first line shows in the banner on every page, and clicking it opens the full list.
 // Add a line at the TOP when the brand itself changes: logos, colors, type, illustrations, photos, icons, patterns, templates, posts,
 // components or guidelines added, changed or removed. Never remove or rewrite older lines. Updates about a project go in that project's own `updates` list instead.
-// Do NOT add one for edits to this hub's own layout, wording or features. [UTC time, area of the hub, what changed, page it opens (the part after # in the address)] ----
+// Do NOT add one for edits to this hub's own layout, wording or features. [UTC time, area of the hub, what changed, page it opens (the part after # in the address), other pages it also changed (optional, separated by spaces)]
+// These lines also fill in the "Last updated" date under every page title, so list every page a change touches. ----
 const UPDATES=[
  ["2026-12-31T17:44Z", "Templates", "New presentation template, based on the Town Hall design", "presentation"],
  ["2026-12-31T17:13Z", "Graphics", "International flag added in our brand style", "flags"],
  ["2026-12-31T17:09Z", "Graphics", "Canada and USA flags added in our brand style", "flags"],
  ["2026-12-31T17:07Z", "Graphics", "Flags now have their own page. The 11 older icons were removed, use line icons, icon tiles or illustrations instead", "flags"],
  ["2026-12-31T17:02Z", "Graphics", "Examples added showing how to use the patterns", "patterns"],
- ["2026-12-31T17:00Z", "Website", "Website page designs and components updated with the new illustrations, round icons and full-color partner logos", "website-pages"],
+ ["2026-12-31T17:00Z", "Website", "Website page designs and components updated with the new illustrations, round icons and full-color partner logos", "website-pages",'website'],
  ["2026-12-31T16:31Z", "Graphics", "Icon tiles for light backgrounds redesigned with a softer circle and a yellow spot", "icon-tiles"],
  ["2026-12-31T16:21Z", "Graphics", "Icon tiles now come in light and dark versions", "icon-tiles"],
- ["2026-12-31T16:16Z", "Graphics", "100 line icons and 110 icon tiles added", "line-icons"],
- ["2026-12-31T15:42Z", "Graphics", "Illustrations redrawn in a simpler style, now 100 in 10 groups", "illustrations"],
+ ["2026-12-31T16:16Z", "Graphics", "100 line icons and 110 icon tiles added", "line-icons",'icon-tiles'],
+ ["2026-12-31T15:42Z", "Graphics", "Illustrations redrawn in a simpler style, now 100 in 10 groups", "illustrations",'illustration-guide'],
  ['2026-12-24T21:12Z','Graphics','Link to the full photo library in Google Drive added','photos'],
  ['2026-12-24T20:02Z','Graphics','28 brand photos added','photos'],
  ['2026-12-24T19:47Z','Templates','SVG downloads added for social posts','social'],
@@ -22,8 +23,8 @@ const UPDATES=[
  ['2026-12-24T19:10Z','Graphics','Illustrations replaced with a new set of 51, for light and dark backgrounds','illustrations'],
  ['2026-12-24T18:22Z','Website','UI components added','website'],
  ['2026-12-24T16:49Z','Website','Website page designs added','website-pages'],
- ['2026-12-24T16:49Z','Templates','Newsletters and LinkedIn banners added','newsletters'],
- ['2026-12-24T14:47Z','Brand','Brand hub started: logos, icons, flags, patterns, maps, trucks and first templates','logos'],
+ ['2026-12-24T16:49Z','Templates','Newsletters and LinkedIn banners added','newsletters','banners'],
+ ['2026-12-24T14:47Z','Brand','Brand hub started: logos, icons, flags, patterns, maps, trucks and first templates','logos','color typography flags patterns maps trucks presentation business-cards'],
 ];
 
 // ---- Everything on the hub is listed here. To add an asset: drop the file in /assets and add a line. ----
