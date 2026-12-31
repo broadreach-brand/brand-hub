@@ -4,6 +4,7 @@
 // Do NOT add one for edits to this hub's own layout, wording or features. [UTC time, area of the hub, what changed, page it opens (the part after # in the address), other pages it also changed (optional, separated by spaces)]
 // These lines also fill in the "Last updated" date under every page title, so list every page a change touches. ----
 const UPDATES=[
+ ["2026-12-31T19:26Z", "Graphics", "Canada flag redrawn with an accurate maple leaf", "flags"],
  ["2026-12-31T17:44Z", "Templates", "New presentation template, based on the Town Hall design", "presentation"],
  ["2026-12-31T17:13Z", "Graphics", "International flag added in our brand style", "flags"],
  ["2026-12-31T17:09Z", "Graphics", "Canada and USA flags added in our brand style", "flags"],
