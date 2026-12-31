@@ -1,0 +1,22 @@
+# Makes the public copy of the hub. Usage: python3 tools/public.py <folder with the hub's files> <this repository's folder> [projects.json with PUBLIC projects only]
+import shutil,os,sys,json
+S,D=sys.argv[1:3]
+git=os.path.join(D,'.git')
+os.makedirs(D,exist_ok=True)
+for n in os.listdir(D):
+    if n not in('.git','tools'):
+        q=os.path.join(D,n);shutil.rmtree(q) if os.path.isdir(q) else os.remove(q)
+shutil.copytree(S,D,dirs_exist_ok=True,ignore=shutil.ignore_patterns('README.md'))
+h=open(D+'/index.html').read();k='<meta charset="utf-8">\n';assert h.count(k)==1
+open(D+'/index.html','w').write(h.replace(k,k+'<meta name="robots" content="noindex,nofollow">\n'))
+j=open(D+'/app.js').read();a="if(!inClaude){clearTimeout(slow);pstate='ok';return refresh()}";assert j.count(a)==1
+open(D+'/app.js','w').write(j.replace(a,"if(!inClaude){try{pub=await(await fetch('projects.json')).json()}catch{return fail()}clearTimeout(slow);pstate='ok';return refresh()}"))
+# version stamp on scripts and styles, so browsers never mix old and new files
+import re,hashlib
+h=open(D+'/index.html').read()
+open(D+'/index.html','w').write(re.sub(r'(src|href)="([^":?]+\.(?:js|css))"',lambda m:f'{m[1]}="{m[2]}?v={hashlib.md5(open(D+"/"+m[2],"rb").read()).hexdigest()[:8]}"',h))
+P=json.load(open(sys.argv[3])) if len(sys.argv)>3 else []
+json.dump(P,open(D+'/projects.json','w'),ensure_ascii=False)
+open(D+'/.nojekyll','w').close()
+open(D+'/README.md','w').write('# Broad Reach brand hub\n\nBrand assets, templates and guidelines for Broad Reach teams.\nLive site: https://broadreach-brand.github.io/brand-hub/\n\n## Updating the live site\nThis site is a copy of the "Broad Reach brand hub" artifact in Claude. Update it after every change there.\n\n1. Get the current files from the artifact into a folder. Read the live artifact first, so no one else\'s change is lost.\n2. Run `python3 tools/public.py <that folder> <this folder>`. It copies the files, asks search engines not to list the site, and makes browsers load the new version.\n3. Projects set to Public in the artifact go in a JSON list, given as a third argument. Never add private projects.\n4. Commit and push to `main`. The site updates in a minute or two.\n')
+print(len(P),'projects',sum(len(f) for r,_,f in os.walk(D) if '/.git' not in r),'files')
